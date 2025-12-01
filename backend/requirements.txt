@@ -1,0 +1,5 @@
+flask>=2.2
+python-dotenv
+httpx
+flask-cors
+flask-limiter
